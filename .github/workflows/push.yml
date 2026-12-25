@@ -8,3 +8,5 @@ on:
 jobs:
   ci:
     uses: A4-Tacks/mini-rs-lib-ci/.github/workflows/ci.yml@main
+    with:
+      features_comb: macros
